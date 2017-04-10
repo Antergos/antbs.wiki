@@ -5,7 +5,7 @@ Install Python deps with: `sudo pip install -r ./requirements.txt`
 These requirements couldn't be dropped without making substantial changes to the code.
 * Redis database listening on `/var/run/redis/redis.sock`
 * Nginx server (See config [example](https://github.com/Antergos/antbs/tree/master/dist/etc/nginx/conf.d/antbs.conf))
-* [Stormpath](https://stormpath.com) Developer Plan (Free)
+* [Auth0](https://auth0.com) Developer Plan (Free)
 * Github account
 
 ### Other Requirements (Soft)
